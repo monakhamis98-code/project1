@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./assets/style.css" />
+  <title>NW25-L2-Task2</title>
+</head>
+
+<body>
+  <div class="container">
+    <!-- ========================= Task 1 (Dark/Light) ===================== -->
+    <div class="task task-one">
+      <h4>Dark-Light Mode</h4>
+      -------------------------
+      <div class="dark-light-box">
+        <img id="toggleMode" class="icon-mode" src="assets/images/icons/sun.svg" alt="mode" />
+    
+        <div class="content">
+          <h2>Hello World</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Blanditiis consequuntur ratione quisquam voluptatibus sequi dolorum sapiente unde temporibus enim beatae.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================= Task 2 (Change Theme) ===================== -->
+    <div class="task task-two">
+      <h4>Change Theme</h4>
+      -------------------------
+      <div class="theme-wrapper">
+        <div class="colors-box">
+          <span class="color" data-color="#000000" style="background:#000000"></span>
+          <span class="color" data-color="#008000" style="background:#008000"></span>
+          <span class="color" data-color="#800080" style="background:#800080"></span>
+          <span class="color" data-color="#0000ff" style="background:#0000ff"></span>
+        </div>
+        <div class="theme-box">
+          <h2>Hello World</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Blanditiis consequuntur ratione quisquam voluptatibus sequi dolorum sapiente unde temporibus enim beatae.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================= Task 3 (Text Editor) ====================== -->
+    <div class="task task-three">
+      <h4>Text Editor</h4>
+      -------------------------
+      <div class="editor-container">
+        <div class="toolbar">
+          <button class="btn reset" title="Reset"><i class="fa-solid fa-arrows-rotate"></i></button>
+          <button class="btn plus"><i class="fa-solid fa-plus"></i></button>
+          <button class="btn minus"><i class="fa-solid fa-minus"></i></button>
+          <button class="btn bold"><i class="fa-solid fa-bold"></i></button>
+          <button class="btn italic"><i class="fa-solid fa-italic"></i></button>
+          <button class="btn left" title="Align Left"><i class="fa-solid fa-align-left"></i></button>
+          <button class="btn center" title="Align Center"><i class="fa-solid fa-align-center"></i></button>
+          <button class="btn right" title="Align Right"><i class="fa-solid fa-align-right"></i></button>
+          <input type="color" class="colorPick" />
+        </div>
+        <div class="editor" contenteditable="true"></div>
+    
+      </div>
+    </div>
+    
+    <!-- ========================= Task 4 (Accordion) =========================== -->
+    <div class="task task-four">
+      <h4>Accordion</h4>
+      -------------------------
+      <div class="accordion-box">
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>What is HTML?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="accordion-body">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae
+            quaerat atque eos, et recusandae quas voluptatem repellendus? Ullam,
+            expedita? Sapiente molestias tenetur illo ex libero consectetur.
+            Fugit labore similique temporibus.
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>What is CSS?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="accordion-body">
+            Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Saepe
+            consequatur nisi, itaque, voluptas quos, alias molestiae odio
+            laboriosam incidunt irritus rerum dicta dolorem minima repellat
+            nostrum vitae! Repellat obcaecati sint cum!
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>What is JavaScript?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+          <div class="accordion-body">
+            Lorem ipsum dolor, sit amet, consectetur adipisicing elit. Saepe
+            consequatur nisi, itaque, voluptas quos, alias molestiae odio
+            laboriosam incidunt irritus rerum dicta dolorem minima repellat
+            nostrum vitae! Repellat obcaecati sint cum!
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- ========================= Task 5 (choose product) ================= -->
+    <div class="task task-five">
+      <h4>choose product</h4>
+      -------------------------
+      <div class="product-wrapper">
+        <div class="product-thumbs">
+          <img src="assets/images/f4.png" class="thumb active" />
+          <img src="assets/images/f2.png" class="thumb" />
+          <img src="assets/images/f3.png" class="thumb" />
+          <img src="assets/images/f1.png" class="thumb" />
+        </div>
+        <div class="product-main">
+          <img id="mainProduct" src="assets/images/f4.png" />
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./assets/script.js" defer></script>
+</body>
+
+</html>
